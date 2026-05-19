@@ -1,0 +1,34 @@
+{
+  "1": {
+    "num_nodes": 49935,
+    "num_edges": 6938,
+    "num_features": 7,
+    "num_fraud": 3353,
+    "edge_type_0": 4,
+    "edge_type_1": 6934
+  },
+  "2": {
+    "num_nodes": 25649,
+    "num_edges": 1402,
+    "num_features": 7,
+    "num_fraud": 3286,
+    "edge_type_0": 2,
+    "edge_type_1": 1400
+  },
+  "3": {
+    "num_nodes": 46251,
+    "num_edges": 418,
+    "num_features": 7,
+    "num_fraud": 806,
+    "edge_type_0": 4,
+    "edge_type_1": 414
+  },
+  "4": {
+    "num_nodes": 36358,
+    "num_edges": 3268,
+    "num_features": 7,
+    "num_fraud": 768,
+    "edge_type_0": 2,
+    "edge_type_1": 3266
+  }
+}

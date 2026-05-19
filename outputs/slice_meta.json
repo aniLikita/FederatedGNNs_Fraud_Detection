@@ -1,0 +1,30 @@
+{
+  "feature_cols": [
+    "step",
+    "amount",
+    "type_CASH_IN",
+    "type_CASH_OUT",
+    "type_DEBIT",
+    "type_PAYMENT",
+    "type_TRANSFER"
+  ],
+  "numerical_cols": [
+    "step",
+    "amount"
+  ],
+  "encoded_type_cols": [
+    "type_CASH_IN",
+    "type_CASH_OUT",
+    "type_DEBIT",
+    "type_PAYMENT",
+    "type_TRANSFER"
+  ],
+  "id_cols": [
+    "nameOrig",
+    "nameDest"
+  ],
+  "target_col": "isFraud",
+  "total_rows": 158193,
+  "total_fraud": 8213,
+  "total_normal": 149980
+}

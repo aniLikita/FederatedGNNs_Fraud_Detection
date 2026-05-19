@@ -1,0 +1,24 @@
+{
+  "n_clients": 4,
+  "skew_ratio": 0.7,
+  "random_state": 42,
+  "type_cols": [
+    "type_CASH_IN",
+    "type_CASH_OUT",
+    "type_DEBIT",
+    "type_PAYMENT",
+    "type_TRANSFER"
+  ],
+  "client_sizes": {
+    "1": 49935,
+    "2": 25649,
+    "3": 46251,
+    "4": 36358
+  },
+  "client_fraud": {
+    "1": 3353,
+    "2": 3286,
+    "3": 806,
+    "4": 768
+  }
+}

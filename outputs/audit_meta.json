@@ -1,0 +1,14 @@
+{
+  "total_rows": 6362620,
+  "total_fraud": 8213,
+  "total_normal": 6354407,
+  "type_counts": {
+    "PAYMENT": 2151495,
+    "CASH_OUT": 2237500,
+    "CASH_IN": 1399284,
+    "TRANSFER": 532909,
+    "DEBIT": 41432
+  },
+  "paysim_path": "data/PS_20174392719_1491204439457_log.csv",
+  "device": "cpu"
+}
